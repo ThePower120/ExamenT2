@@ -27,3 +27,15 @@ while (contador < numNotas)
     }
     contador++; 
 }
+double promedio = 0;
+CalcularEstadisticas(numNotas, sumaNotas, ref promedio);
+
+Console.WriteLine("\n--- Reporte del Salón ---");
+Console.WriteLine($"Promedio : {promedio:F2}");
+Console.WriteLine($"Nota máxima : {notaMaxima}");
+Console.WriteLine($"Nota mínima : {notaMinima}");
+
+void CalcularEstadisticas(int totalNotas, int suma, ref double prom)
+{
+    prom = (double)suma / totalNotas;
+}
