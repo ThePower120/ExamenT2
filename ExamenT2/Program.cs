@@ -3,6 +3,8 @@ int numNotas = int.Parse(Console.ReadLine());
 
 int contador = 0;
 int sumaNotas = 0;
+int notaMaxima = -1; 
+int notaMinima = 21;
 
 while (contador < numNotas)
 {
@@ -15,6 +17,13 @@ while (contador < numNotas)
         notaActual = int.Parse(Console.ReadLine());
     }
     sumaNotas = sumaNotas + notaActual;
-    
+    if (notaActual > notaMaxima)
+    {
+        notaMaxima = notaActual;
+    }
+    if (notaActual < notaMinima)
+    {
+        notaMinima = notaActual;
+    }
     contador++; 
 }
